@@ -1,4 +1,16 @@
 function main(config, profileName) {
+
+  // 设置 HTTP 和 SOCKS5 代理账号密码
+  config["authentication"] = [
+    "passwall:MyPassword123"
+  ];
+
+  // 本机访问免密码
+  config["skip-auth-prefixes"] = [
+    "127.0.0.1/32",
+    "::1/128"
+  ];
+  
   const socks5ProxyName = "自建Socks5-ISP";
   const aiGroupName = "🤖 AI专用";
 
