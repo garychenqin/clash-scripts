@@ -1,4 +1,16 @@
 function main(config, profileName) {
+
+  // 设置 HTTP 和 SOCKS5 代理账号密码
+  config["authentication"] = [
+    "passwall:MyPassword123"
+  ];
+
+  // 本机访问免密码
+  config["skip-auth-prefixes"] = [
+    "127.0.0.1/32",
+    "::1/128"
+  ];
+  
   const httpProxyName = "自建HTTP-ISP";
   const aiGroupName = "🤖 AI专用";
 
@@ -27,8 +39,8 @@ function main(config, profileName) {
    * AI 专用分流规则
    */
   const aiRules = [
-    `PROCESS-NAME,codex,${aiGroupName}`,
-    `PROCESS-NAME,Codex (Aperitif),${aiGroupName}`,
+    // `PROCESS-NAME,codex,${aiGroupName}`,
+    // `PROCESS-NAME,Codex (Aperitif),${aiGroupName}`,
     `DOMAIN-SUFFIX,chatgpt.com,${aiGroupName}`,
     `DOMAIN-SUFFIX,openai.com,${aiGroupName}`,
     `DOMAIN-SUFFIX,ipinfo.io,${aiGroupName}`
