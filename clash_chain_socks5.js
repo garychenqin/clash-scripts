@@ -32,8 +32,8 @@ function main(config, profileName) {
 
 
   const aiRules = [
-    `PROCESS-NAME,codex,${aiGroupName}`,
-    `PROCESS-NAME,Codex (Aperitif),${aiGroupName}`,
+    // `PROCESS-NAME,codex,${aiGroupName}`,
+    // `PROCESS-NAME,Codex (Aperitif),${aiGroupName}`,
     `DOMAIN-SUFFIX,chatgpt.com,${aiGroupName}`,
     `DOMAIN-SUFFIX,openai.com,${aiGroupName}`,
     `DOMAIN-SUFFIX,ipinfo.io,${aiGroupName}`
